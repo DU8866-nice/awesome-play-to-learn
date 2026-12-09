@@ -1,0 +1,43 @@
+name: 推荐资源 / Recommend a resource
+description: 推荐一个能动手玩的学习资源 / Suggest a hands-on learning resource
+title: "[推荐] "
+labels: ["recommendation"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 网址 / Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - 数学与统计 / Math and statistics
+        - 物理、工程与天文 / Physics, engineering and astronomy
+        - 生命、化学与地球 / Life, chemistry and Earth
+        - 编程与命令行 / Coding and the command line
+        - 算法、网络与系统 / Algorithms, networks and systems
+        - 机器学习与大模型 / Machine learning and LLMs
+        - 声音与音乐 / Sound and music
+        - 社会、经济与思维 / Society, economics and thinking
+        - 综合平台 / All-round sites
+        - 自己做互动讲解 / Make your own
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由 / Why
+      description: 它能让人学会什么？有没有中文？免费吗？要下载吗？ / What does it teach? Is there a Chinese version? Is it free? Does it need a download?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认 / Checks
+      options:
+        - label: 能动手操作，不只是视频或文章 / It is hands-on, not just a video or article
+          required: true

@@ -1,0 +1,783 @@
+# 清单数据。README.md 和 README.en.md 都由 scripts/build_readme.py 从这里生成。
+# kind: explain（互动讲解）、game（学习游戏）、sim（仿真/沙盒）、tool（制作工具）
+# cost: free（默认，可省略）、freemium（部分免费）、paid（付费）
+# zh: true 表示有中文界面或中文版（只在确认过时才标）
+# desktop: true 表示要下载安装，不能直接在网页里玩
+# own: true 表示是本清单作者自己的项目
+
+paths:
+  - zh: "中小学生、家长和老师"
+    en: "Students, parents and teachers"
+    items: [PhET 互动仿真, 数学乐, GeoGebra, Scale of the Universe 2, Ableton Learning Music]
+  - zh: "刚开始学编程"
+    en: "Just starting to code"
+    items: [Learn Git Branching, Flexbox Froggy, SQL Murder Mystery, CodeCombat, Human Resource Machine]
+  - zh: "计算机专业、准备面试"
+    en: "CS students and interview prep"
+    items: [VisuAlgo, Hello 算法, Nandgame, The Deadlock Empire, The Secret Lives of Data：Raft]
+  - zh: "想看懂 AI 和大模型"
+    en: "Understanding AI and LLMs"
+    items: [TensorFlow Playground, Transformer Explainer, LLM Visualization, Tiktokenizer, MLU-Explain]
+  - zh: "想做自己的互动讲解"
+    en: "Making your own explorables"
+    items: [Idyll, Observable, Mafs, p5.js, Game-Anything]
+
+categories:
+  - id: math
+    zh: "数学与统计"
+    en: "Math and statistics"
+    items:
+      - name: "Seeing Theory"
+        url: https://seeing-theory.brown.edu/
+        repo: seeingtheory/Seeing-Theory
+        kind: explain
+        zh_desc: "布朗大学的概率统计入门：抛硬币、条件概率、贝叶斯、回归，拖一拖就能看到分布怎么变。"
+        en_desc: "Brown University's visual introduction to probability and statistics, from coin flips to Bayesian inference and regression."
+      - name: "Immersive Math"
+        url: http://immersivemath.com/ila/index.html
+        kind: explain
+        zh_desc: "号称第一本全交互的线性代数教科书，向量、矩阵、特征值的每张图都能拖动。"
+        en_desc: "A linear algebra textbook where every figure is interactive, from vectors to eigenvalues."
+      - name: "Explained Visually"
+        url: https://setosa.io/ev/
+        kind: explain
+        zh_desc: "特征向量、马尔可夫链、主成分分析、最小二乘等概念的交互图解，每篇几分钟读完。"
+        en_desc: "Short interactive explainers on eigenvectors, Markov chains, PCA, least squares and more."
+      - name: "An Interactive Introduction to Fourier Transforms"
+        url: https://www.jezzamon.com/fourier/
+        repo: Jezzamonn/fourier
+        kind: explain
+        zh_desc: "用一串旋转的圆圈画出任意图形来讲傅里叶变换，还能自己画一笔让圆圈复现。"
+        en_desc: "Explains Fourier transforms with spinning circles that redraw any shape, including one you draw."
+      - name: "GeoGebra"
+        url: https://www.geogebra.org/
+        repo: geogebra/geogebra
+        kind: tool
+        zh: true
+        zh_desc: "动态几何、函数作图、3D 和概率计算器，资源库里有大量老师做好的互动课件。"
+        en_desc: "Dynamic geometry, graphing, 3D and probability tools, with a large library of ready-made interactive lessons."
+      - name: "Desmos"
+        url: https://www.desmos.com/calculator
+        kind: tool
+        zh: true
+        zh_desc: "在线图形计算器，给函数加个滑块就能看参数怎么改变图像，很适合自己做小实验。"
+        en_desc: "An online graphing calculator; add a slider to any parameter and watch the graph change."
+      - name: "数学乐"
+        name_en: "Shuxuele (Math is Fun in Chinese)"
+        url: https://www.shuxuele.com/
+        kind: explain
+        zh: true
+        zh_desc: "Math is Fun 的中文版，小学到高中的数学概念配图解和小互动，适合孩子自学。"
+        en_desc: "The Chinese edition of Math is Fun, with illustrated lessons and small interactives from primary to high school."
+      - name: "Polypad"
+        url: https://polypad.amplify.com/
+        kind: tool
+        zh_desc: "原 Mathigon 的虚拟教具：数块、分数条、代数瓦片、几何拼板，拖到画布上自由摆。"
+        en_desc: "Virtual manipulatives (number tiles, fraction bars, algebra tiles, geometry shapes), formerly from Mathigon."
+      - name: "Euclidea"
+        url: https://www.euclidea.xyz/
+        kind: game
+        cost: freemium
+        zh_desc: "尺规作图解谜游戏，用最少的步数画出题目要求的图形，越往后越烧脑。"
+        en_desc: "A ruler-and-compass construction puzzle game; build each figure in as few moves as possible."
+
+  - id: physics
+    zh: "物理、工程与天文"
+    en: "Physics, engineering and astronomy"
+    items:
+      - name: "PhET 互动仿真"
+        name_en: "PhET Interactive Simulations"
+        url: https://phet.colorado.edu/
+        url_zh: https://phet.colorado.edu/zh_CN/
+        kind: sim
+        zh: true
+        zh_desc: "科罗拉多大学的免费仿真，覆盖物理、化学、数学、生物和地球科学，很多有简体中文，不少学校上课在用。"
+        en_desc: "Free simulations from the University of Colorado covering physics, chemistry, math, biology and earth science, many translated into Chinese."
+      - name: "Bartosz Ciechanowski"
+        url: https://ciechanow.ski/
+        kind: explain
+        zh_desc: "机械表、GPS、相机镜头、内燃机、机翼、自行车……一篇讲透一样东西，几十张可以拖动的 3D 图。"
+        en_desc: "Long-form explainers on mechanical watches, GPS, camera lenses, engines, airfoils and more, each with dozens of draggable 3D figures."
+      - name: "Falstad 电路模拟器"
+        name_en: "Falstad Circuit Simulator"
+        url: https://www.falstad.com/circuit/
+        repo: sharpie7/circuitjs1
+        kind: sim
+        zh_desc: "在浏览器里搭电路，电流用流动的小点表示，内置几十个从 RC 电路到运放的示例。"
+        en_desc: "Build circuits in the browser and watch current flow as moving dots; dozens of examples from RC circuits to op-amps."
+      - name: "Ray Optics Simulation"
+        url: https://phydemo.app/ray-optics/
+        repo: ricktu288/ray-optics
+        kind: sim
+        zh: true
+        zh_desc: "几何光学仿真：摆放透镜、反射镜和光源，看光线怎么折射成像。"
+        en_desc: "A geometric optics simulator; place lenses, mirrors and light sources and trace the rays."
+      - name: "myPhysicsLab"
+        url: https://www.myphysicslab.com/
+        repo: myphysicslab/myphysicslab
+        kind: sim
+        zh_desc: "单摆、弹簧、碰撞、滚动等经典力学仿真，可以改参数、拖动物体、看能量图。"
+        en_desc: "Classical mechanics simulations (pendulums, springs, collisions) with adjustable parameters and energy graphs."
+      - name: "oPhysics"
+        url: https://ophysics.com/
+        kind: sim
+        zh_desc: "运动学、力、波、光学、电磁学的上百个小仿真，按高中物理章节分好类。"
+        en_desc: "Hundreds of small simulations on kinematics, forces, waves, optics and electromagnetism, organized like a physics course."
+      - name: "Algodoo"
+        url: https://www.algodoo.com/
+        kind: sim
+        desktop: true
+        zh_desc: "2D 物理沙盒，画个圆、加个铰链就能动起来，适合孩子边玩边体会力学。"
+        en_desc: "A 2D physics sandbox where anything you draw starts moving; good for playful mechanics."
+      - name: "Logisim-evolution"
+        url: https://github.com/logisim-evolution/logisim-evolution
+        repo: logisim-evolution/logisim-evolution
+        kind: sim
+        desktop: true
+        zh_desc: "数字逻辑电路教学软件，从门电路一路搭到简单 CPU，很多大学的数字电路课在用。"
+        en_desc: "Educational digital logic software used in many university courses, from gates up to a simple CPU."
+      - name: "Digital"
+        url: https://github.com/hneemann/Digital
+        repo: hneemann/Digital
+        kind: sim
+        desktop: true
+        zh_desc: "另一款数字电路设计和仿真工具，可以单步运行、看时序图，还能导出到 FPGA。"
+        en_desc: "Another digital circuit designer and simulator with stepping, timing diagrams and FPGA export."
+      - name: "Scale of the Universe 2"
+        url: https://htwins.net/scale2/
+        kind: explain
+        zh_desc: "从普朗克长度一路缩放到可观测宇宙，直观感受原子、细胞、地球、星系的尺度差别。"
+        en_desc: "Zoom from the Planck length to the observable universe to get a feel for scale."
+      - name: "Stellarium Web"
+        url: https://stellarium-web.org/
+        repo: Stellarium/stellarium-web-engine
+        kind: sim
+        zh_desc: "网页版天象仪，查看任意时间、任意地点的星空，点一颗星就能看它的资料。"
+        en_desc: "A planetarium in the browser; see the sky from any place and time and click any object for details."
+      - name: "NASA's Eyes"
+        url: https://eyes.nasa.gov/
+        kind: sim
+        zh_desc: "NASA 的 3D 太阳系，能看行星、小行星和航天器的实时位置，回放探测任务。"
+        en_desc: "NASA's 3D solar system with real-time positions of planets, asteroids and spacecraft, plus mission replays."
+      - name: "Kerbal Space Program"
+        url: https://www.kerbalspaceprogram.com/
+        kind: game
+        cost: paid
+        desktop: true
+        zh_desc: "自己造火箭、规划轨道、登陆月球，很多人是在这里第一次真正搞懂轨道力学。"
+        en_desc: "Build rockets and fly real orbital mechanics; many people first understand orbits here."
+
+  - id: life
+    zh: "生命、化学与地球"
+    en: "Life, chemistry and Earth"
+    items:
+      - name: "Cell Size and Scale"
+        url: https://learn.genetics.utah.edu/content/cells/scale/
+        kind: explain
+        zh_desc: "犹他大学出品，拖动滑块从咖啡豆缩放到碳原子，看细胞、病毒、分子到底有多小。"
+        en_desc: "From the University of Utah; zoom from a coffee bean down to a carbon atom to compare cells, viruses and molecules."
+      - name: "Learn.Genetics"
+        url: https://learn.genetics.utah.edu/
+        kind: explain
+        zh_desc: "同一团队的遗传学、细胞生物学和神经科学互动课，有虚拟实验和动画。"
+        en_desc: "The same team's interactive lessons on genetics, cell biology and neuroscience, with virtual labs."
+      - name: "Foldit"
+        url: https://fold.it/
+        kind: game
+        desktop: true
+        zh_desc: "蛋白质折叠解谜游戏，玩家找到的结构被用在真实的科研论文里。"
+        en_desc: "A protein-folding puzzle game whose player solutions have contributed to published research."
+      - name: "Eterna"
+        url: https://eternagame.org/
+        repo: eternagame/EternaJS
+        kind: game
+        zh_desc: "设计能折叠成指定形状的 RNA 序列，斯坦福等团队发起的公民科学游戏。"
+        en_desc: "Design RNA sequences that fold into target shapes; a citizen-science game started at Stanford and Carnegie Mellon."
+      - name: "ChemCollective 虚拟实验室"
+        name_en: "ChemCollective Virtual Labs"
+        url: https://chemcollective.org/vlabs
+        kind: sim
+        zh_desc: "卡内基梅隆大学的虚拟化学实验：滴定、配溶液、测 pH，不用担心试剂和安全。"
+        en_desc: "Carnegie Mellon's virtual chemistry labs for titrations, solutions and pH, without the risk."
+      - name: "NB 虚拟实验"
+        name_en: "NOBOOK Virtual Labs"
+        url: https://www.nobook.com/
+        kind: sim
+        cost: freemium
+        zh: true
+        zh_desc: "国内中学常用的物理、化学、生物虚拟实验平台，按教材章节组织，部分功能付费。"
+        en_desc: "A Chinese virtual lab platform for school physics, chemistry and biology, organized by textbook chapter."
+      - name: "En-ROADS"
+        url: https://en-roads.climateinteractive.org/
+        kind: sim
+        zh_desc: "气候政策模拟器：调碳价、能源结构、植树，马上看到 2100 年全球会升温多少。"
+        en_desc: "A climate policy simulator; change carbon prices, energy mix or forestry and see warming by 2100."
+      - name: "earth.nullschool"
+        url: https://earth.nullschool.net/
+        repo: cambecc/earth
+        kind: explain
+        zh_desc: "全球风场、洋流、海浪和空气质量的实时动画地图，看台风是怎么转起来的。"
+        en_desc: "A live animated globe of winds, ocean currents, waves and air quality."
+
+  - id: coding
+    zh: "编程与命令行（学习游戏）"
+    en: "Coding and the command line (learning games)"
+    items:
+      - name: "Learn Git Branching"
+        url: https://learngitbranching.js.org/
+        url_zh: https://learngitbranching.js.org/?locale=zh_CN
+        repo: pcottle/learnGitBranching
+        kind: game
+        zh: true
+        zh_desc: "在可视化的提交树上敲真实的 Git 命令闯关，分支、变基、cherry-pick 一看就懂。"
+        en_desc: "Type real Git commands against a visual commit tree; branching, rebasing and cherry-picking become obvious."
+      - name: "Oh My Git!"
+        url: https://ohmygit.org/
+        repo: git-learning-game/oh-my-git
+        kind: game
+        desktop: true
+        zh_desc: "用卡牌玩 Git 的开源游戏，每一张牌是一条命令，仓库的变化实时画出来。"
+        en_desc: "An open-source card game for learning Git, with the repository drawn live as you play."
+      - name: "Flexbox Froggy"
+        url: https://flexboxfroggy.com/
+        url_zh: https://flexboxfroggy.com/#zh-cn
+        repo: thomaspark/flexboxfroggy
+        kind: game
+        zh: true
+        zh_desc: "写 CSS Flexbox 把青蛙送上对应颜色的荷叶，24 关学完常用属性。"
+        en_desc: "Write CSS Flexbox to move frogs onto their lily pads; 24 levels cover the common properties."
+      - name: "Grid Garden"
+        url: https://cssgridgarden.com/
+        url_zh: https://cssgridgarden.com/#zh-cn
+        repo: thomaspark/gridgarden
+        kind: game
+        zh: true
+        zh_desc: "同一作者的 CSS Grid 版本，用网格布局给胡萝卜浇水、给杂草喷药。"
+        en_desc: "The same author's CSS Grid game; water the carrots and poison the weeds with grid layout."
+      - name: "CSS Diner"
+        url: https://flukeout.github.io/
+        repo: flukeout/css-diner
+        kind: game
+        zh_desc: "用 CSS 选择器从餐桌上“点”出指定的盘子和食物，32 关练熟选择器。"
+        en_desc: "Pick plates and food off a table with CSS selectors; 32 levels of selector practice."
+      - name: "SQL Murder Mystery"
+        url: https://mystery.knightlab.com/
+        repo: NUKnightLab/sql-mysteries
+        kind: game
+        zh_desc: "在一座城市的数据库里用 SQL 查线索，找出谋杀案的凶手。"
+        en_desc: "Query a city's database with SQL to solve a murder."
+      - name: "Elevator Saga"
+        url: https://play.elevatorsaga.com/
+        repo: magwo/elevatorsaga
+        kind: game
+        zh_desc: "写 JavaScript 调度电梯，在规定时间里运走足够多的乘客，练事件和算法。"
+        en_desc: "Program elevators in JavaScript to move enough passengers in time; practice events and scheduling."
+      - name: "Untrusted"
+        url: https://alex.nisnevich.com/untrusted/
+        repo: AlexNisnevich/untrusted
+        kind: game
+        zh_desc: "游戏的源代码就摆在你面前，改掉它的 JavaScript 才能闯过每一关。"
+        en_desc: "The game's own JavaScript is in front of you; rewrite it to get through each level."
+      - name: "CodeCombat"
+        url: https://codecombat.com/
+        repo: codecombat/codecombat
+        kind: game
+        cost: freemium
+        zh: true
+        zh_desc: "写 Python 或 JavaScript 指挥英雄打怪升级，面向中小学生，有中文界面。"
+        en_desc: "Write Python or JavaScript to guide a hero through dungeons; aimed at school students."
+      - name: "CodinGame"
+        url: https://www.codingame.com/
+        kind: game
+        zh_desc: "写代码控制游戏里的角色，和全世界玩家的 AI 对战，支持几十种语言。"
+        en_desc: "Write code that plays games and pit your bots against other players', in dozens of languages."
+      - name: "Screeps"
+        url: https://screeps.com/
+        repo: screeps/screeps
+        kind: game
+        cost: paid
+        zh_desc: "用 JavaScript 指挥殖民地的多人策略游戏，代码 24 小时在服务器上跑。"
+        en_desc: "A multiplayer strategy game where your JavaScript runs your colony around the clock."
+      - name: "Nandgame"
+        url: https://nandgame.com/
+        kind: game
+        zh_desc: "只给你与非门，一关关搭出加法器、内存、CPU，最后在自己造的计算机上写程序。"
+        en_desc: "Start with NAND gates and build adders, memory and a CPU, then program the computer you built."
+      - name: "Turing Complete"
+        url: https://turingcomplete.game/
+        kind: game
+        cost: paid
+        desktop: true
+        zh_desc: "从逻辑门到 CPU 再到汇编语言的电路解谜游戏，比 Nandgame 更长、更有剧情。"
+        en_desc: "A circuit puzzle game from logic gates to a CPU and its assembly language, longer and more story-driven than Nandgame."
+      - name: "Human Resource Machine"
+        url: https://tomorrowcorporation.com/humanresourcemachine
+        kind: game
+        cost: paid
+        desktop: true
+        zh_desc: "拖拽指令让小职员搬箱子，其实就是在写汇编：循环、跳转、内存都在里面。"
+        en_desc: "Drag instructions to make office workers move boxes; it's assembly programming in disguise."
+      - name: "7 Billion Humans"
+        url: https://tomorrowcorporation.com/7billionhumans
+        kind: game
+        cost: paid
+        desktop: true
+        zh_desc: "上一款的续作，一条程序同时指挥很多人，讲的是并行和协作。"
+        en_desc: "The sequel, where one program drives many workers at once; a game about parallelism."
+      - name: "Zachtronics 系列"
+        name_en: "Zachtronics games"
+        url: https://www.zachtronics.com/
+        kind: game
+        cost: paid
+        desktop: true
+        zh_desc: "TIS-100、SHENZHEN I/O、EXAPUNKS 等硬核编程解谜游戏，写汇编、画电路板、做黑客任务。"
+        en_desc: "Hard programming puzzle games such as TIS-100, SHENZHEN I/O and EXAPUNKS."
+      - name: "Terminus"
+        url: https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html
+        repo: mprat/Terminus
+        kind: game
+        zh_desc: "MIT 学生做的文字冒险，用 ls、cd、mv 探索世界，学最基础的命令行。"
+        en_desc: "A text adventure from MIT where ls, cd and mv are how you explore; the gentlest command-line intro."
+      - name: "OverTheWire Bandit"
+        url: https://overthewire.org/wargames/bandit/
+        kind: game
+        zh_desc: "SSH 登录服务器一关关找密码，练 Linux 命令行和基础安全知识。"
+        en_desc: "SSH into a server and find each level's password; Linux command line and security basics."
+      - name: "Command Challenge"
+        url: https://cmdchallenge.com/
+        repo: jarv/cmdchallenge
+        kind: game
+        zh_desc: "每题用一行 Bash 解决，答案在真实的容器里运行检查。"
+        en_desc: "Solve each task with a single Bash command, checked in a real container."
+      - name: "The Deadlock Empire"
+        url: https://deadlockempire.github.io/
+        repo: deadlockempire/deadlockempire.github.io
+        kind: game
+        zh_desc: "你来扮演调度器，安排线程的执行顺序让程序出错，学会死锁和竞态条件。"
+        en_desc: "Play the scheduler and interleave threads until the program breaks; learn deadlocks and race conditions."
+      - name: "Regex Crossword"
+        url: https://regexcrossword.com/
+        kind: game
+        zh_desc: "正则表达式填字游戏，行和列的正则都要同时满足。"
+        en_desc: "Crossword puzzles where every row and column is a regular expression."
+      - name: "RegexOne"
+        url: https://regexone.com/
+        kind: explain
+        zh_desc: "一步一个小练习的正则表达式入门，每课都能在页面里直接试。"
+        en_desc: "A step-by-step regex tutorial with an exercise on every page."
+      - name: "Vim Adventures"
+        url: https://vim-adventures.com/
+        kind: game
+        cost: freemium
+        zh_desc: "只能用 Vim 按键走路和改东西的冒险游戏，前几关免费。"
+        en_desc: "An adventure game you play with Vim keys; the first levels are free."
+      - name: "The Book of Shaders"
+        url: https://thebookofshaders.com/
+        url_zh: https://thebookofshaders.com/?lan=ch
+        repo: patriciogonzalezvivo/thebookofshaders
+        kind: explain
+        zh: true
+        zh_desc: "片元着色器入门书，每个例子旁边就是代码，改一个数字画面马上变。"
+        en_desc: "A gentle guide to fragment shaders; every example sits next to editable code."
+      - name: "WebGL Fundamentals"
+        url: https://webglfundamentals.org/
+        url_zh: https://webglfundamentals.org/webgl/lessons/zh_cn/
+        repo: gfxfundamentals/webgl-fundamentals
+        kind: explain
+        zh: true
+        zh_desc: "从原理讲 WebGL 的教程，例子能在页面里直接改代码运行，有完整中文翻译。"
+        en_desc: "WebGL from first principles, with live editable examples and a full Chinese translation."
+
+  - id: algorithms
+    zh: "算法、网络与系统"
+    en: "Algorithms, networks and systems"
+    items:
+      - name: "VisuAlgo"
+        url: https://visualgo.net/en
+        url_zh: https://visualgo.net/zh
+        kind: explain
+        zh: true
+        zh_desc: "新加坡国立大学出品，排序、链表、树、图、动态规划的动画，可以输入自己的数据单步看。"
+        en_desc: "From the National University of Singapore; step through sorting, trees, graphs and more on your own data."
+      - name: "Hello 算法"
+        name_en: "Hello Algo"
+        url: https://www.hello-algo.com/
+        repo: krahets/hello-algo
+        kind: explain
+        zh: true
+        zh_desc: "动画图解数据结构与算法的开源书，十几种语言的代码都能一键运行。"
+        en_desc: "An open-source book that animates data structures and algorithms, with runnable code in a dozen languages."
+      - name: "Algorithm Visualizer"
+        url: https://algorithm-visualizer.org/
+        repo: algorithm-visualizer/algorithm-visualizer
+        kind: explain
+        zh_desc: "代码一行行执行时，旁边同步画出数组、树和图的变化，可以改代码再跑。"
+        en_desc: "Watch arrays, trees and graphs change as the code runs line by line, and edit the code yourself."
+      - name: "Data Structure Visualizations"
+        url: https://www.cs.usfca.edu/~galles/visualization/Algorithms.html
+        kind: explain
+        zh_desc: "旧金山大学的经典动画：堆、AVL 树、红黑树、哈希表、B 树，一步步插入删除。"
+        en_desc: "Classic step-by-step animations of heaps, AVL and red-black trees, hash tables and B-trees."
+      - name: "PathFinding.js"
+        url: https://qiao.github.io/PathFinding.js/visual/
+        repo: qiao/PathFinding.js
+        kind: sim
+        zh_desc: "在网格上画墙，看 A*、Dijkstra、广度优先等算法怎么一格格找到路。"
+        en_desc: "Draw walls on a grid and watch A*, Dijkstra and breadth-first search find a path."
+      - name: "Red Blob Games"
+        url: https://www.redblobgames.com/
+        kind: explain
+        zh_desc: "游戏开发里的算法：A* 寻路、六边形网格、噪声地图生成，每篇的图都能拖。"
+        en_desc: "Game-development algorithms such as A*, hexagonal grids and noise-based maps, with draggable diagrams."
+      - name: "Visualizing Algorithms"
+        url: https://bost.ocks.org/mike/algorithms/
+        kind: explain
+        zh_desc: "D3 作者 Mike Bostock 的经典文章，用动画讲采样、洗牌、排序和迷宫生成。"
+        en_desc: "Mike Bostock's classic essay animating sampling, shuffling, sorting and maze generation."
+      - name: "Sorting Algorithms Animations"
+        url: https://www.toptal.com/developers/sorting-algorithms
+        kind: explain
+        zh_desc: "8 种排序算法在随机、近乎有序、逆序等输入下同时跑，对比一目了然。"
+        en_desc: "Eight sorting algorithms racing side by side on random, nearly sorted and reversed input."
+      - name: "The Secret Lives of Data：Raft"
+        name_en: "The Secret Lives of Data: Raft"
+        url: https://thesecretlivesofdata.com/raft/
+        repo: benbjohnson/thesecretlivesofdata
+        kind: explain
+        zh_desc: "用动画一步步讲分布式共识算法 Raft：选主、日志复制、网络分区。"
+        en_desc: "An animated walkthrough of the Raft consensus algorithm: leader election, log replication and partitions."
+      - name: "The Illustrated TLS 1.3 Connection"
+        url: https://tls13.xargs.org/
+        repo: syncsynchalt/illustrated-tls13
+        kind: explain
+        zh_desc: "逐字节拆开一次 HTTPS 握手，每个字节是什么意思、怎么算出来的都能点开看。"
+        en_desc: "Every byte of a TLS 1.3 handshake, explained and annotated."
+      - name: "Float Exposed"
+        url: https://float.exposed/
+        kind: tool
+        zh_desc: "点一下浮点数的某一位，看它怎么影响数值，弄懂 0.1 + 0.2 为什么不等于 0.3。"
+        en_desc: "Flip the bits of a floating-point number and see the value change."
+      - name: "Visual 6502"
+        url: http://www.visual6502.org/JSSim/
+        kind: sim
+        zh_desc: "在晶体管级别模拟 6502 芯片（Apple II 等老电脑用的 CPU），看每个时钟周期哪些晶体管在导通。"
+        en_desc: "A transistor-level simulation of the 6502 CPU, lighting up each transistor as it runs."
+
+  - id: ai
+    zh: "机器学习与大模型"
+    en: "Machine learning and LLMs"
+    items:
+      - name: "TensorFlow Playground"
+        url: https://playground.tensorflow.org/
+        repo: tensorflow/playground
+        kind: sim
+        zh_desc: "在浏览器里训练一个小神经网络，调层数、激活函数、学习率，看每个神经元学到了什么。"
+        en_desc: "Train a small neural network in the browser and see what each neuron learns."
+      - name: "CNN Explainer"
+        url: https://poloclub.github.io/cnn-explainer/
+        repo: poloclub/cnn-explainer
+        kind: explain
+        zh_desc: "佐治亚理工的卷积神经网络图解：点开任意一层，看卷积、激活、池化怎么算。"
+        en_desc: "Georgia Tech's interactive convolutional neural network; click any layer to see the math."
+      - name: "Transformer Explainer"
+        url: https://poloclub.github.io/transformer-explainer/
+        repo: poloclub/transformer-explainer
+        kind: explain
+        zh_desc: "在浏览器里跑 GPT-2，输入一句话，看注意力和下一个词的概率怎么算出来，可调温度。"
+        en_desc: "Runs GPT-2 in your browser and shows attention and next-token probabilities for your own text."
+      - name: "LLM Visualization"
+        url: https://bbycroft.net/llm
+        repo: bbycroft/llm-viz
+        kind: explain
+        zh_desc: "用 3D 动画走一遍小型 GPT 的每一步矩阵运算，能看清每个数字从哪来。"
+        en_desc: "A 3D walkthrough of every matrix operation inside a small GPT."
+      - name: "Tiktokenizer"
+        url: https://tiktokenizer.vercel.app/
+        repo: dqbd/tiktokenizer
+        kind: tool
+        zh_desc: "粘一段文字，看它被各家模型的分词器切成哪些 token，中文和英文差多少。"
+        en_desc: "Paste text and see how different models' tokenizers split it into tokens."
+      - name: "GAN Lab"
+        url: https://poloclub.github.io/ganlab/
+        repo: poloclub/ganlab
+        kind: sim
+        zh_desc: "在浏览器里训练生成对抗网络，看生成器和判别器怎么一来一回地对抗。"
+        en_desc: "Train a GAN in the browser and watch the generator and discriminator compete."
+      - name: "Diffusion Explainer"
+        url: https://poloclub.github.io/diffusion-explainer/
+        repo: poloclub/diffusion-explainer
+        kind: explain
+        zh_desc: "看 Stable Diffusion 怎么从一张噪声图一步步去噪，生成符合提示词的图片。"
+        en_desc: "See how Stable Diffusion denoises step by step into an image that matches the prompt."
+      - name: "MLU-Explain"
+        url: https://mlu-explain.github.io/
+        repo: aws-samples/aws-mlu-explain
+        kind: explain
+        zh_desc: "亚马逊机器学习大学的交互文章：偏差与方差、ROC、交叉验证、决策树、强化学习。"
+        en_desc: "Amazon's Machine Learning University explainers on bias and variance, ROC curves, cross-validation, trees and more."
+      - name: "PAIR AI Explorables"
+        url: https://pair.withgoogle.com/explorables/
+        repo: PAIR-code/ai-explorables
+        kind: explain
+        zh_desc: "谷歌 PAIR 团队的短文：模型的公平性、差分隐私、模型会不会记住训练数据。"
+        en_desc: "Google PAIR's short explainers on fairness, differential privacy and model memorization."
+      - name: "Understanding UMAP"
+        url: https://pair-code.github.io/understanding-umap/
+        repo: PAIR-code/understanding-umap
+        kind: explain
+        zh_desc: "降维算法 UMAP 和 t-SNE 对比，调参数看同一份数据被画成什么样。"
+        en_desc: "Compares UMAP and t-SNE and shows how their parameters reshape the same data."
+      - name: "Embedding Projector"
+        url: https://projector.tensorflow.org/
+        kind: tool
+        zh_desc: "在 3D 里浏览词向量，搜一个词看它的“邻居”，直观理解 embedding。"
+        en_desc: "Browse word embeddings in 3D and look up any word's nearest neighbours."
+      - name: "R2D3：机器学习视觉入门"
+        name_en: "R2D3: A Visual Introduction to Machine Learning"
+        url: http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
+        kind: explain
+        zh_desc: "用滚动动画讲决策树：怎么根据海拔和房价区分纽约和旧金山的房子。"
+        en_desc: "A scrolling explainer of decision trees, telling New York homes from San Francisco ones."
+      - name: "Distill"
+        url: https://distill.pub/
+        kind: explain
+        zh_desc: "机器学习研究的交互论文期刊，2021 年起暂停更新，但特征可视化、注意力等旧文仍是经典。"
+        en_desc: "An interactive machine learning journal, on hiatus since 2021; its articles remain classics."
+      - name: "Teachable Machine"
+        url: https://teachablemachine.withgoogle.com/
+        kind: tool
+        zh_desc: "不写代码，用摄像头或麦克风几分钟训练一个图像、声音或姿势分类模型。"
+        en_desc: "Train an image, sound or pose classifier with your webcam or microphone in minutes, no code."
+
+  - id: sound
+    zh: "声音与音乐"
+    en: "Sound and music"
+    items:
+      - name: "Chrome Music Lab"
+        url: https://musiclab.chromeexperiments.com/
+        repo: googlecreativelab/chrome-music-lab
+        kind: sim
+        zh_desc: "谷歌的十几个音乐小实验：声波、频谱、和弦、节奏、作曲，小朋友也能玩。"
+        en_desc: "Google's set of music experiments on sound waves, spectrograms, chords, rhythm and composition."
+      - name: "Ableton Learning Music"
+        url: https://learningmusic.ableton.com/
+        kind: explain
+        zh: true
+        zh_desc: "在浏览器里学节拍、旋律、和弦、编曲，有简体和繁体中文。"
+        en_desc: "Learn beats, melody, chords and song structure in the browser, available in 19 languages."
+      - name: "Ableton Learning Synths"
+        url: https://learningsynths.ableton.com/
+        kind: explain
+        zh_desc: "合成器原理：振荡器、滤波器、包络、LFO，每节都有可以直接弹的合成器。"
+        en_desc: "How synthesizers work, from oscillators to envelopes and LFOs, with a playable synth on every page."
+      - name: "Waveforms"
+        url: https://waveforms.surge.sh/
+        repo: joshwcomeau/waveforms
+        kind: explain
+        zh_desc: "声波、频率、振幅和谐波的互动讲解，波形可以拖动也能听见。"
+        en_desc: "An interactive explanation of sound waves, frequency, amplitude and harmonics that you can see and hear."
+      - name: "musictheory.net"
+        url: https://www.musictheory.net/
+        kind: explain
+        zh_desc: "免费的乐理课程和练习：读谱、音程、和弦、调号，还有练耳。"
+        en_desc: "Free music theory lessons and exercises on notation, intervals, chords, keys and ear training."
+      - name: "Hooktheory TheoryTab"
+        url: https://www.hooktheory.com/theorytab
+        kind: explain
+        cost: freemium
+        zh_desc: "流行歌曲的旋律和和弦走向可视化，边听边看这首歌用了哪些和弦。"
+        en_desc: "Popular songs' melodies and chord progressions, visualized in sync with the music."
+      - name: "Syntorial"
+        url: https://www.syntorial.com/
+        kind: game
+        cost: paid
+        desktop: true
+        zh_desc: "练耳式合成器课程：先听一个音色，再自己拧旋钮把它做出来。"
+        en_desc: "Synth programming through ear training: hear a patch, then recreate it."
+
+  - id: society
+    zh: "社会、经济与思维"
+    en: "Society, economics and thinking"
+    items:
+      - name: "The Evolution of Trust"
+        url: https://ncase.me/trust/
+        url_zh: https://sekai.co/trust/
+        repo: ncase/trust
+        kind: game
+        zh: true
+        zh_desc: "用博弈论小游戏讲信任为什么会崩塌、又怎么重建；链接是网友翻译的简体中文版。"
+        en_desc: "A game-theory game about why trust breaks down and how it can be rebuilt; translated into 37 languages."
+      - name: "Parable of the Polygons"
+        url: https://ncase.me/polygons/
+        repo: ncase/polygons
+        kind: sim
+        zh_desc: "每个形状只是“有一点点”偏好和同类做邻居，整个社会就会走向隔离。"
+        en_desc: "Small individual biases about neighbours add up to a segregated society."
+      - name: "We Become What We Behold"
+        url: https://ncase.me/wbwwb/
+        repo: ncase/wbwwb
+        kind: game
+        zh_desc: "5 分钟小游戏，你当摄像师，体会新闻怎么放大冲突。"
+        en_desc: "A five-minute game where you are the camera operator, about how news cycles amplify conflict."
+      - name: "To Build a Better Ballot"
+        url: https://ncase.me/ballot/
+        repo: ncase/ballot
+        kind: explain
+        zh_desc: "拖动候选人和选民，比较简单多数、排序复选、赞成投票等制度结果有什么不同。"
+        en_desc: "Drag candidates and voters to compare plurality, ranked-choice, approval and other voting systems."
+      - name: "The Wisdom and/or Madness of Crowds"
+        url: https://ncase.me/crowds/
+        repo: ncase/crowds
+        kind: explain
+        zh_desc: "画一张社交网络，看想法和情绪怎么传播，什么样的网络聪明，什么样的会失控。"
+        en_desc: "Draw a social network and watch ideas spread; what makes a crowd wise or mad."
+      - name: "What Happens Next?"
+        url: https://ncase.me/covid-19/
+        repo: ncase/covid-19
+        kind: sim
+        zh_desc: "和流行病学家合作的传染病模型讲解，自己调参数看疫情曲线怎么变。"
+        en_desc: "An epidemic model explainer made with an epidemiologist; play with the parameters yourself."
+      - name: "Bad News"
+        url: https://www.getbadnews.com/
+        kind: game
+        zh_desc: "扮演造谣者攒粉丝，学会假新闻常用的六种套路，来自剑桥大学的研究项目。"
+        en_desc: "Play a fake-news tycoon and learn the common manipulation tactics; from a Cambridge research project."
+      - name: "The Pudding"
+        url: https://pudding.cool/
+        kind: explain
+        zh_desc: "用数据和交互讲文化话题的视觉文章，从流行歌词到人名变迁。"
+        en_desc: "Visual, interactive data essays on culture, from song lyrics to names."
+
+  - id: hubs
+    zh: "综合平台"
+    en: "All-round sites"
+    items:
+      - name: "Neal.fun"
+        url: https://neal.fun/
+        kind: explain
+        zh_desc: "一堆找“数字感”的小网页：深海有多深、太空有多大、花掉一千亿美元要买多少东西。"
+        en_desc: "Playful sites about scale and numbers: the deep sea, the size of space, spending a fortune."
+      - name: "Explorable Explanations"
+        url: https://explorabl.es/
+        kind: explain
+        zh_desc: "Nicky Case 维护的互动讲解合集，按学科收录了上百个作品。"
+        en_desc: "Nicky Case's hub of explorable explanations, with hundreds of works by subject."
+      - name: "Brilliant"
+        url: https://brilliant.org/
+        kind: explain
+        cost: paid
+        zh_desc: "商业化的互动课程平台，数学、科学、编程和数据分析，每节课都要动手做题。"
+        en_desc: "A commercial platform of hands-on courses in math, science, programming and data."
+
+  - id: make
+    zh: "自己做互动讲解"
+    en: "Make your own"
+    items:
+      - name: "Game-Anything"
+        url: https://github.com/HKUDS/Game-Anything
+        repo: HKUDS/Game-Anything
+        kind: tool
+        zh_desc: "港大数据智能实验室（HKUDS）的开源工具，装进 AI 编程助手后说一句想学什么，就生成一个把知识点藏在规则里的浏览器小游戏；GameHub 上能玩别人做好的。"
+        en_desc: "An open-source kit from HKU's Data Intelligence Lab for AI coding assistants; say what you want to learn and it builds a browser game whose rules encode the key ideas. Play others' games on GameHub."
+      - name: "Idyll"
+        url: https://idyll-lang.org/
+        repo: idyll-lang/idyll
+        kind: tool
+        zh_desc: "用类似 Markdown 的语法写可交互文章，变量、滑块和图表直接写在正文里。"
+        en_desc: "Write interactive articles in a Markdown-like language with variables, sliders and charts inline."
+      - name: "Observable"
+        url: https://observablehq.com/
+        kind: tool
+        cost: freemium
+        zh_desc: "在线 JavaScript 笔记本，改一个单元格整页联动，很多数据可视化讲解都在这上面写。"
+        en_desc: "Reactive JavaScript notebooks in the browser, home to many data-visualization explainers."
+      - name: "Mafs"
+        url: https://mafs.dev/
+        repo: stevenpetryk/mafs
+        kind: tool
+        zh_desc: "React 组件库，几行代码做出能拖动点和函数的数学图。"
+        en_desc: "React components for interactive math: draggable points, functions and vectors."
+      - name: "p5.js"
+        url: https://p5js.org/
+        url_zh: https://p5js.org/zh-Hans/
+        repo: processing/p5.js
+        kind: tool
+        zh: true
+        zh_desc: "面向艺术和教育的 JavaScript 绘图库，在线编辑器打开就能写，做小仿真最容易上手。"
+        en_desc: "A JavaScript library for creative coding with an online editor; the easiest start for small simulations."
+      - name: "Tangle"
+        url: http://worrydream.com/Tangle/
+        repo: worrydream/Tangle
+        kind: tool
+        zh_desc: "Bret Victor 做的“可拖动数字”小库，“探索式讲解”这个说法就来自他 2011 年的文章。"
+        en_desc: "Bret Victor's library for reactive, draggable numbers in text, from the author of the Explorable Explanations essay."
+      - name: "Manim"
+        url: https://github.com/3b1b/manim
+        repo: 3b1b/manim
+        kind: tool
+        zh_desc: "3Blue1Brown 做数学动画用的 Python 引擎，适合把讲解做成视频。"
+        en_desc: "The Python engine 3Blue1Brown uses for math animations; for explainers as videos."
+      - name: "Motion Canvas"
+        url: https://motion-canvas.io/
+        repo: motion-canvas/motion-canvas
+        kind: tool
+        zh_desc: "用 TypeScript 代码做讲解动画，时间轴和代码同步，适合技术类视频。"
+        en_desc: "Create explanatory animations in TypeScript with a synced timeline, popular for technical videos."
+
+  - id: own
+    zh: "中文互动实验（本清单作者的项目）"
+    en: "Chinese explorables (by the author of this list)"
+    items:
+      - name: "动手学信号与系统"
+        name_en: "Dive into Signals"
+        url: https://du8866-nice.github.io/dive-into-signals/
+        repo: DU8866-nice/dive-into-signals
+        kind: explain
+        zh: true
+        own: true
+        zh_desc: "7 个实验：傅里叶级数、卷积、采样与混叠、DFT、零极点、调幅。"
+        en_desc: "Seven labs on Fourier series, convolution, sampling and aliasing, the DFT, poles and zeros, and AM."
+      - name: "动手玩大模型"
+        name_en: "LLM Explorables"
+        url: https://du8866-nice.github.io/llm-explorables/
+        repo: DU8866-nice/llm-explorables
+        kind: explain
+        zh: true
+        own: true
+        zh_desc: "6 个实验：分词、采样温度、注意力、RoPE、KV Cache、LoRA。"
+        en_desc: "Six labs on tokenization, sampling, attention, RoPE, the KV cache and LoRA."
+      - name: "动手玩智能体"
+        name_en: "Agent Explorables"
+        url: https://du8866-nice.github.io/agent-explorables/
+        repo: DU8866-nice/agent-explorables
+        kind: explain
+        zh: true
+        own: true
+        zh_desc: "5 个实验：智能体为什么费 token、上下文压缩、RAG 分块、MMR、pass@k。"
+        en_desc: "Five labs on agent token costs, context compaction, RAG chunking, MMR and pass@k."
+      - name: "动手玩声音"
+        name_en: "Sound Explorables"
+        url: https://du8866-nice.github.io/sound-explorables/
+        repo: DU8866-nice/sound-explorables
+        kind: explain
+        zh: true
+        own: true
+        zh_desc: "5 个实验：波形与音色、ADSR、滤波器、平均律与纯律、鼓机音序器。"
+        en_desc: "Five labs on timbre, ADSR, filters, tuning and a step sequencer."
+
+related:
+  - name: "awesome-explorables"
+    url: https://github.com/blob42/awesome-explorables
+    repo: blob42/awesome-explorables
+    zh_desc: "英文的探索式讲解清单。"
+    en_desc: "An English list of explorable explanations."
+  - name: "awesome-learn-by-playing"
+    url: https://github.com/lmammino/awesome-learn-by-playing
+    repo: lmammino/awesome-learn-by-playing
+    zh_desc: "英文的“边玩边学”技术游戏清单。"
+    en_desc: "Tech resources for learning by playing games."
+  - name: "Explorable Explanations（Bret Victor，2011）"
+    name_en: "Explorable Explanations (Bret Victor, 2011)"
+    url: http://worrydream.com/ExplorableExplanations/
+    zh_desc: "“探索式讲解”这个概念的出处，值得一读。"
+    en_desc: "The essay that named the idea."
