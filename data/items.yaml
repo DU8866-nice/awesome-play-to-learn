@@ -272,12 +272,13 @@ categories:
         kind: game
         zh_desc: "写 JavaScript 调度电梯，在规定时间里运走足够多的乘客，练事件和算法。"
         en_desc: "Program elevators in JavaScript to move enough passengers in time; practice events and scheduling."
-      - name: "Untrusted"
-        url: https://alex.nisnevich.com/untrusted/
-        repo: AlexNisnevich/untrusted
+      - name: "WarriorJS"
+        url: https://warriorjs.com/
+        repo: olistic/warriorjs
         kind: game
-        zh_desc: "游戏的源代码就摆在你面前，改掉它的 JavaScript 才能闯过每一关。"
-        en_desc: "The game's own JavaScript is in front of you; rewrite it to get through each level."
+        desktop: true
+        zh_desc: "用 JavaScript 给战士写 AI，一层层爬塔打怪，在命令行里玩，需要先装 Node.js。"
+        en_desc: "Write the AI for a warrior in JavaScript and climb a tower floor by floor; played in the terminal with Node.js."
       - name: "CodeCombat"
         url: https://codecombat.com/
         repo: codecombat/codecombat
@@ -532,12 +533,6 @@ categories:
         kind: tool
         zh_desc: "在 3D 里浏览词向量，搜一个词看它的“邻居”，直观理解 embedding。"
         en_desc: "Browse word embeddings in 3D and look up any word's nearest neighbours."
-      - name: "R2D3：机器学习视觉入门"
-        name_en: "R2D3: A Visual Introduction to Machine Learning"
-        url: http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
-        kind: explain
-        zh_desc: "用滚动动画讲决策树：怎么根据海拔和房价区分纽约和旧金山的房子。"
-        en_desc: "A scrolling explainer of decision trees, telling New York homes from San Francisco ones."
       - name: "Distill"
         url: https://distill.pub/
         kind: explain
@@ -614,7 +609,7 @@ categories:
         zh_desc: "每个形状只是“有一点点”偏好和同类做邻居，整个社会就会走向隔离。"
         en_desc: "Small individual biases about neighbours add up to a segregated society."
       - name: "We Become What We Behold"
-        url: https://ncase.me/wbwwb/
+        url: https://ncase.itch.io/wbwwb
         repo: ncase/wbwwb
         kind: game
         zh_desc: "5 分钟小游戏，你当摄像师，体会新闻怎么放大冲突。"

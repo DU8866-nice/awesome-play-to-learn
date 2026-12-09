@@ -7,14 +7,6 @@
   "pushed": "2026-09-09",
   "stars": 97506
  },
- "AlexNisnevich/untrusted": {
-  "archived": false,
-  "created": "2013-03-09",
-  "fetched": "2026-12-09",
-  "license": null,
-  "pushed": "2025-05-31",
-  "stars": 4682
- },
  "DU8866-nice/agent-explorables": {
   "archived": false,
   "created": "2026-12-08",
@@ -53,7 +45,7 @@
   "fetched": "2026-12-09",
   "license": "MIT",
   "pushed": "2026-12-09",
-  "stars": 3633
+  "stars": 3639
  },
  "Jezzamonn/fourier": {
   "archived": false,
@@ -351,6 +343,14 @@
   "pushed": "2025-04-08",
   "stars": 1492
  },
+ "olistic/warriorjs": {
+  "archived": false,
+  "created": "2015-04-29",
+  "fetched": "2026-12-09",
+  "license": "MIT",
+  "pushed": "2026-03-27",
+  "stars": 9538
+ },
  "patriciogonzalezvivo/thebookofshaders": {
   "archived": false,
   "created": "2015-03-15",
@@ -365,7 +365,7 @@
   "fetched": "2026-12-09",
   "license": "MIT",
   "pushed": "2026-12-07",
-  "stars": 34314
+  "stars": 34315
  },
  "poloclub/cnn-explainer": {
   "archived": false,

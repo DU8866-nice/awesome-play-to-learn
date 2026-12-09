@@ -12,7 +12,7 @@
 
 好东西很多，但散落在各个大学、个人博客和游戏平台上，大部分是英文。这份清单把能直接上手的挑出来，按学科分好类，每条写清楚它能让你学会什么，并标出有中文的、收费的和需要下载的。
 
-收录 111 个资源 · 星标数据更新于 2026-12-09
+收录 110 个资源 · 星标数据更新于 2026-12-09
 
 ## 目录
 
@@ -23,7 +23,7 @@
 - [生命、化学与地球](#cat-life)（8）
 - [编程与命令行（学习游戏）](#cat-coding)（25）
 - [算法、网络与系统](#cat-algorithms)（12）
-- [机器学习与大模型](#cat-ai)（14）
+- [机器学习与大模型](#cat-ai)（13）
 - [声音与音乐](#cat-sound)（7）
 - [社会、经济与思维](#cat-society)（8）
 - [综合平台](#cat-hubs)（3）
@@ -104,7 +104,7 @@
 - **[CSS Diner](https://flukeout.github.io/)** 🎮 — 用 CSS 选择器从餐桌上“点”出指定的盘子和食物，32 关练熟选择器。 ⭐ 2.9k · [源码](https://github.com/flukeout/css-diner)
 - **[SQL Murder Mystery](https://mystery.knightlab.com/)** 🎮 — 在一座城市的数据库里用 SQL 查线索，找出谋杀案的凶手。 ⭐ 2.3k · [源码](https://github.com/NUKnightLab/sql-mysteries)
 - **[Elevator Saga](https://play.elevatorsaga.com/)** 🎮 — 写 JavaScript 调度电梯，在规定时间里运走足够多的乘客，练事件和算法。 ⭐ 2.6k · [源码](https://github.com/magwo/elevatorsaga)
-- **[Untrusted](https://alex.nisnevich.com/untrusted/)** 🎮 — 游戏的源代码就摆在你面前，改掉它的 JavaScript 才能闯过每一关。 ⭐ 4.7k · [源码](https://github.com/AlexNisnevich/untrusted)
+- **[WarriorJS](https://warriorjs.com/)** 🎮 💻 — 用 JavaScript 给战士写 AI，一层层爬塔打怪，在命令行里玩，需要先装 Node.js。 ⭐ 9.5k · [源码](https://github.com/olistic/warriorjs)
 - **[CodeCombat](https://codecombat.com/)** 🎮 🀄 🪙 — 写 Python 或 JavaScript 指挥英雄打怪升级，面向中小学生，有中文界面。 ⭐ 8.6k · [源码](https://github.com/codecombat/codecombat)
 - **[CodinGame](https://www.codingame.com/)** 🎮 — 写代码控制游戏里的角色，和全世界玩家的 AI 对战，支持几十种语言。
 - **[Screeps](https://screeps.com/)** 🎮 💰 — 用 JavaScript 指挥殖民地的多人策略游戏，代码 24 小时在服务器上跑。 ⭐ 3.4k · [源码](https://github.com/screeps/screeps)
@@ -153,7 +153,6 @@
 - **[PAIR AI Explorables](https://pair.withgoogle.com/explorables/)** 📖 — 谷歌 PAIR 团队的短文：模型的公平性、差分隐私、模型会不会记住训练数据。 ⭐ 71 · [源码](https://github.com/PAIR-code/ai-explorables)
 - **[Understanding UMAP](https://pair-code.github.io/understanding-umap/)** 📖 — 降维算法 UMAP 和 t-SNE 对比，调参数看同一份数据被画成什么样。 ⭐ 200 · [源码](https://github.com/PAIR-code/understanding-umap)
 - **[Embedding Projector](https://projector.tensorflow.org/)** 🛠️ — 在 3D 里浏览词向量，搜一个词看它的“邻居”，直观理解 embedding。
-- **[R2D3：机器学习视觉入门](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)** 📖 — 用滚动动画讲决策树：怎么根据海拔和房价区分纽约和旧金山的房子。
 - **[Distill](https://distill.pub/)** 📖 — 机器学习研究的交互论文期刊，2021 年起暂停更新，但特征可视化、注意力等旧文仍是经典。
 - **[Teachable Machine](https://teachablemachine.withgoogle.com/)** 🛠️ — 不写代码，用摄像头或麦克风几分钟训练一个图像、声音或姿势分类模型。
 
@@ -173,7 +172,7 @@
 
 - **[The Evolution of Trust](https://sekai.co/trust/)** 🎮 🀄 — 用博弈论小游戏讲信任为什么会崩塌、又怎么重建；链接是网友翻译的简体中文版。 ⭐ 6.4k · [源码](https://github.com/ncase/trust)
 - **[Parable of the Polygons](https://ncase.me/polygons/)** 🔬 — 每个形状只是“有一点点”偏好和同类做邻居，整个社会就会走向隔离。 ⭐ 1.4k · [源码](https://github.com/ncase/polygons)
-- **[We Become What We Behold](https://ncase.me/wbwwb/)** 🎮 — 5 分钟小游戏，你当摄像师，体会新闻怎么放大冲突。 ⭐ 1.5k · [源码](https://github.com/ncase/wbwwb)
+- **[We Become What We Behold](https://ncase.itch.io/wbwwb)** 🎮 — 5 分钟小游戏，你当摄像师，体会新闻怎么放大冲突。 ⭐ 1.5k · [源码](https://github.com/ncase/wbwwb)
 - **[To Build a Better Ballot](https://ncase.me/ballot/)** 📖 — 拖动候选人和选民，比较简单多数、排序复选、赞成投票等制度结果有什么不同。 ⭐ 224 · [源码](https://github.com/ncase/ballot)
 - **[The Wisdom and/or Madness of Crowds](https://ncase.me/crowds/)** 📖 — 画一张社交网络，看想法和情绪怎么传播，什么样的网络聪明，什么样的会失控。 ⭐ 450 · [源码](https://github.com/ncase/crowds)
 - **[What Happens Next?](https://ncase.me/covid-19/)** 🔬 — 和流行病学家合作的传染病模型讲解，自己调参数看疫情曲线怎么变。 ⭐ 235 · [源码](https://github.com/ncase/covid-19)

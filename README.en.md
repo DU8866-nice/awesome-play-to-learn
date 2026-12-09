@@ -12,7 +12,7 @@ Dragging a slider once teaches more than watching a video ten times. These resou
 
 Good ones are scattered across university sites, personal blogs and game stores. This list picks the hands-on ones, sorts them by subject, says what each one teaches, and flags Chinese versions, paid products and downloads.
 
-111 resources · star counts refreshed 2026-12-09
+110 resources · star counts refreshed 2026-12-09
 
 ## Contents
 
@@ -23,7 +23,7 @@ Good ones are scattered across university sites, personal blogs and game stores.
 - [Life, chemistry and Earth](#cat-life) (8)
 - [Coding and the command line (learning games)](#cat-coding) (25)
 - [Algorithms, networks and systems](#cat-algorithms) (12)
-- [Machine learning and LLMs](#cat-ai) (14)
+- [Machine learning and LLMs](#cat-ai) (13)
 - [Sound and music](#cat-sound) (7)
 - [Society, economics and thinking](#cat-society) (8)
 - [All-round sites](#cat-hubs) (3)
@@ -104,7 +104,7 @@ Only resources you can **actually interact with** are listed: things to drag, ch
 - **[CSS Diner](https://flukeout.github.io/)** 🎮 — Pick plates and food off a table with CSS selectors; 32 levels of selector practice. ⭐ 2.9k · [source](https://github.com/flukeout/css-diner)
 - **[SQL Murder Mystery](https://mystery.knightlab.com/)** 🎮 — Query a city's database with SQL to solve a murder. ⭐ 2.3k · [source](https://github.com/NUKnightLab/sql-mysteries)
 - **[Elevator Saga](https://play.elevatorsaga.com/)** 🎮 — Program elevators in JavaScript to move enough passengers in time; practice events and scheduling. ⭐ 2.6k · [source](https://github.com/magwo/elevatorsaga)
-- **[Untrusted](https://alex.nisnevich.com/untrusted/)** 🎮 — The game's own JavaScript is in front of you; rewrite it to get through each level. ⭐ 4.7k · [source](https://github.com/AlexNisnevich/untrusted)
+- **[WarriorJS](https://warriorjs.com/)** 🎮 💻 — Write the AI for a warrior in JavaScript and climb a tower floor by floor; played in the terminal with Node.js. ⭐ 9.5k · [source](https://github.com/olistic/warriorjs)
 - **[CodeCombat](https://codecombat.com/)** 🎮 🀄 🪙 — Write Python or JavaScript to guide a hero through dungeons; aimed at school students. ⭐ 8.6k · [source](https://github.com/codecombat/codecombat)
 - **[CodinGame](https://www.codingame.com/)** 🎮 — Write code that plays games and pit your bots against other players', in dozens of languages.
 - **[Screeps](https://screeps.com/)** 🎮 💰 — A multiplayer strategy game where your JavaScript runs your colony around the clock. ⭐ 3.4k · [source](https://github.com/screeps/screeps)
@@ -153,7 +153,6 @@ Only resources you can **actually interact with** are listed: things to drag, ch
 - **[PAIR AI Explorables](https://pair.withgoogle.com/explorables/)** 📖 — Google PAIR's short explainers on fairness, differential privacy and model memorization. ⭐ 71 · [source](https://github.com/PAIR-code/ai-explorables)
 - **[Understanding UMAP](https://pair-code.github.io/understanding-umap/)** 📖 — Compares UMAP and t-SNE and shows how their parameters reshape the same data. ⭐ 200 · [source](https://github.com/PAIR-code/understanding-umap)
 - **[Embedding Projector](https://projector.tensorflow.org/)** 🛠️ — Browse word embeddings in 3D and look up any word's nearest neighbours.
-- **[R2D3: A Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)** 📖 — A scrolling explainer of decision trees, telling New York homes from San Francisco ones.
 - **[Distill](https://distill.pub/)** 📖 — An interactive machine learning journal, on hiatus since 2021; its articles remain classics.
 - **[Teachable Machine](https://teachablemachine.withgoogle.com/)** 🛠️ — Train an image, sound or pose classifier with your webcam or microphone in minutes, no code.
 
@@ -173,7 +172,7 @@ Only resources you can **actually interact with** are listed: things to drag, ch
 
 - **[The Evolution of Trust](https://ncase.me/trust/)** 🎮 🀄 — A game-theory game about why trust breaks down and how it can be rebuilt; translated into 37 languages. ⭐ 6.4k · [source](https://github.com/ncase/trust)
 - **[Parable of the Polygons](https://ncase.me/polygons/)** 🔬 — Small individual biases about neighbours add up to a segregated society. ⭐ 1.4k · [source](https://github.com/ncase/polygons)
-- **[We Become What We Behold](https://ncase.me/wbwwb/)** 🎮 — A five-minute game where you are the camera operator, about how news cycles amplify conflict. ⭐ 1.5k · [source](https://github.com/ncase/wbwwb)
+- **[We Become What We Behold](https://ncase.itch.io/wbwwb)** 🎮 — A five-minute game where you are the camera operator, about how news cycles amplify conflict. ⭐ 1.5k · [source](https://github.com/ncase/wbwwb)
 - **[To Build a Better Ballot](https://ncase.me/ballot/)** 📖 — Drag candidates and voters to compare plurality, ranked-choice, approval and other voting systems. ⭐ 224 · [source](https://github.com/ncase/ballot)
 - **[The Wisdom and/or Madness of Crowds](https://ncase.me/crowds/)** 📖 — Draw a social network and watch ideas spread; what makes a crowd wise or mad. ⭐ 450 · [source](https://github.com/ncase/crowds)
 - **[What Happens Next?](https://ncase.me/covid-19/)** 🔬 — An epidemic model explainer made with an epidemiologist; play with the parameters yourself. ⭐ 235 · [source](https://github.com/ncase/covid-19)
