@@ -12,7 +12,7 @@
 
 好东西很多，但散落在各个大学、个人博客和游戏平台上，大部分是英文。这份清单把能直接上手的挑出来，按学科分好类，每条写清楚它能让你学会什么，并标出有中文的、收费的和需要下载的。
 
-收录 110 个资源 · 星标数据更新于 2026-12-09
+收录 110 个资源 · 星标数据更新于 2026-12-14
 
 ## 目录
 
@@ -78,7 +78,7 @@
 - **[Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution)** 🔬 💻 — 数字逻辑电路教学软件，从门电路一路搭到简单 CPU，很多大学的数字电路课在用。 ⭐ 8k
 - **[Digital](https://github.com/hneemann/Digital)** 🔬 💻 — 另一款数字电路设计和仿真工具，可以单步运行、看时序图，还能导出到 FPGA。 ⭐ 6.2k
 - **[Scale of the Universe 2](https://htwins.net/scale2/)** 📖 — 从普朗克长度一路缩放到可观测宇宙，直观感受原子、细胞、地球、星系的尺度差别。
-- **[Stellarium Web](https://stellarium-web.org/)** 🔬 — 网页版天象仪，查看任意时间、任意地点的星空，点一颗星就能看它的资料。 ⭐ 674 · [源码](https://github.com/Stellarium/stellarium-web-engine)
+- **[Stellarium Web](https://stellarium-web.org/)** 🔬 — 网页版天象仪，查看任意时间、任意地点的星空，点一颗星就能看它的资料。 ⭐ 676 · [源码](https://github.com/Stellarium/stellarium-web-engine)
 - **[NASA's Eyes](https://eyes.nasa.gov/)** 🔬 — NASA 的 3D 太阳系，能看行星、小行星和航天器的实时位置，回放探测任务。
 - **[Kerbal Space Program](https://www.kerbalspaceprogram.com/)** 🎮 💰 💻 — 自己造火箭、规划轨道、登陆月球，很多人是在这里第一次真正搞懂轨道力学。
 
@@ -127,7 +127,7 @@
 ## 算法、网络与系统
 
 - **[VisuAlgo](https://visualgo.net/zh)** 📖 🀄 — 新加坡国立大学出品，排序、链表、树、图、动态规划的动画，可以输入自己的数据单步看。
-- **[Hello 算法](https://www.hello-algo.com/)** 📖 🀄 — 动画图解数据结构与算法的开源书，十几种语言的代码都能一键运行。 ⭐ 133.2k · [源码](https://github.com/krahets/hello-algo)
+- **[Hello 算法](https://www.hello-algo.com/)** 📖 🀄 — 动画图解数据结构与算法的开源书，十几种语言的代码都能一键运行。 ⭐ 133.3k · [源码](https://github.com/krahets/hello-algo)
 - **[Algorithm Visualizer](https://algorithm-visualizer.org/)** 📖 — 代码一行行执行时，旁边同步画出数组、树和图的变化，可以改代码再跑。 ⭐ 49.7k · [源码](https://github.com/algorithm-visualizer/algorithm-visualizer)
 - **[Data Structure Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)** 📖 — 旧金山大学的经典动画：堆、AVL 树、红黑树、哈希表、B 树，一步步插入删除。
 - **[PathFinding.js](https://qiao.github.io/PathFinding.js/visual/)** 🔬 — 在网格上画墙，看 A*、Dijkstra、广度优先等算法怎么一格格找到路。 ⭐ 8.7k · [源码](https://github.com/qiao/PathFinding.js)
@@ -135,7 +135,7 @@
 - **[Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)** 📖 — D3 作者 Mike Bostock 的经典文章，用动画讲采样、洗牌、排序和迷宫生成。
 - **[Sorting Algorithms Animations](https://www.toptal.com/developers/sorting-algorithms)** 📖 — 8 种排序算法在随机、近乎有序、逆序等输入下同时跑，对比一目了然。
 - **[The Secret Lives of Data：Raft](https://thesecretlivesofdata.com/raft/)** 📖 — 用动画一步步讲分布式共识算法 Raft：选主、日志复制、网络分区。 ⭐ 3.6k · [源码](https://github.com/benbjohnson/thesecretlivesofdata)
-- **[The Illustrated TLS 1.3 Connection](https://tls13.xargs.org/)** 📖 — 逐字节拆开一次 HTTPS 握手，每个字节是什么意思、怎么算出来的都能点开看。 ⭐ 921 · [源码](https://github.com/syncsynchalt/illustrated-tls13)
+- **[The Illustrated TLS 1.3 Connection](https://tls13.xargs.org/)** 📖 — 逐字节拆开一次 HTTPS 握手，每个字节是什么意思、怎么算出来的都能点开看。 ⭐ 922 · [源码](https://github.com/syncsynchalt/illustrated-tls13)
 - **[Float Exposed](https://float.exposed/)** 🛠️ — 点一下浮点数的某一位，看它怎么影响数值，弄懂 0.1 + 0.2 为什么不等于 0.3。
 - **[Visual 6502](http://www.visual6502.org/JSSim/)** 🔬 — 在晶体管级别模拟 6502 芯片（Apple II 等老电脑用的 CPU），看每个时钟周期哪些晶体管在导通。
 
@@ -143,15 +143,15 @@
 ## 机器学习与大模型
 
 - **[TensorFlow Playground](https://playground.tensorflow.org/)** 🔬 — 在浏览器里训练一个小神经网络，调层数、激活函数、学习率，看每个神经元学到了什么。 ⭐ 13.1k · [源码](https://github.com/tensorflow/playground)
-- **[CNN Explainer](https://poloclub.github.io/cnn-explainer/)** 📖 — 佐治亚理工的卷积神经网络图解：点开任意一层，看卷积、激活、池化怎么算。 ⭐ 9.1k · [源码](https://github.com/poloclub/cnn-explainer)
+- **[CNN Explainer](https://poloclub.github.io/cnn-explainer/)** 📖 — 佐治亚理工的卷积神经网络图解：点开任意一层，看卷积、激活、池化怎么算。 ⭐ 9.2k · [源码](https://github.com/poloclub/cnn-explainer)
 - **[Transformer Explainer](https://poloclub.github.io/transformer-explainer/)** 📖 — 在浏览器里跑 GPT-2，输入一句话，看注意力和下一个词的概率怎么算出来，可调温度。 ⭐ 9.3k · [源码](https://github.com/poloclub/transformer-explainer)
 - **[LLM Visualization](https://bbycroft.net/llm)** 📖 — 用 3D 动画走一遍小型 GPT 的每一步矩阵运算，能看清每个数字从哪来。 ⭐ 5.6k · [源码](https://github.com/bbycroft/llm-viz)
 - **[Tiktokenizer](https://tiktokenizer.vercel.app/)** 🛠️ — 粘一段文字，看它被各家模型的分词器切成哪些 token，中文和英文差多少。 ⭐ 1.7k · [源码](https://github.com/dqbd/tiktokenizer)
 - **[GAN Lab](https://poloclub.github.io/ganlab/)** 🔬 — 在浏览器里训练生成对抗网络，看生成器和判别器怎么一来一回地对抗。 ⭐ 1.5k · [源码](https://github.com/poloclub/ganlab)
-- **[Diffusion Explainer](https://poloclub.github.io/diffusion-explainer/)** 📖 — 看 Stable Diffusion 怎么从一张噪声图一步步去噪，生成符合提示词的图片。 ⭐ 519 · [源码](https://github.com/poloclub/diffusion-explainer)
-- **[MLU-Explain](https://mlu-explain.github.io/)** 📖 📦 — 亚马逊机器学习大学的交互文章：偏差与方差、ROC、交叉验证、决策树、强化学习。 ⭐ 944 · [源码](https://github.com/aws-samples/aws-mlu-explain)
+- **[Diffusion Explainer](https://poloclub.github.io/diffusion-explainer/)** 📖 — 看 Stable Diffusion 怎么从一张噪声图一步步去噪，生成符合提示词的图片。 ⭐ 518 · [源码](https://github.com/poloclub/diffusion-explainer)
+- **[MLU-Explain](https://mlu-explain.github.io/)** 📖 📦 — 亚马逊机器学习大学的交互文章：偏差与方差、ROC、交叉验证、决策树、强化学习。 ⭐ 945 · [源码](https://github.com/aws-samples/aws-mlu-explain)
 - **[PAIR AI Explorables](https://pair.withgoogle.com/explorables/)** 📖 — 谷歌 PAIR 团队的短文：模型的公平性、差分隐私、模型会不会记住训练数据。 ⭐ 71 · [源码](https://github.com/PAIR-code/ai-explorables)
-- **[Understanding UMAP](https://pair-code.github.io/understanding-umap/)** 📖 — 降维算法 UMAP 和 t-SNE 对比，调参数看同一份数据被画成什么样。 ⭐ 200 · [源码](https://github.com/PAIR-code/understanding-umap)
+- **[Understanding UMAP](https://pair-code.github.io/understanding-umap/)** 📖 — 降维算法 UMAP 和 t-SNE 对比，调参数看同一份数据被画成什么样。 ⭐ 201 · [源码](https://github.com/PAIR-code/understanding-umap)
 - **[Embedding Projector](https://projector.tensorflow.org/)** 🛠️ — 在 3D 里浏览词向量，搜一个词看它的“邻居”，直观理解 embedding。
 - **[Distill](https://distill.pub/)** 📖 — 机器学习研究的交互论文期刊，2021 年起暂停更新，但特征可视化、注意力等旧文仍是经典。
 - **[Teachable Machine](https://teachablemachine.withgoogle.com/)** 🛠️ — 不写代码，用摄像头或麦克风几分钟训练一个图像、声音或姿势分类模型。
@@ -189,14 +189,14 @@
 <a id="cat-make"></a>
 ## 自己做互动讲解
 
-- **[Game-Anything](https://github.com/HKUDS/Game-Anything)** 🛠️ 🆕 — 港大数据智能实验室（HKUDS）的开源工具，装进 AI 编程助手后说一句想学什么，就生成一个把知识点藏在规则里的浏览器小游戏；GameHub 上能玩别人做好的。 ⭐ 3.6k
+- **[Game-Anything](https://github.com/HKUDS/Game-Anything)** 🛠️ 🆕 — 港大数据智能实验室（HKUDS）的开源工具，装进 AI 编程助手后说一句想学什么，就生成一个把知识点藏在规则里的浏览器小游戏；GameHub 上能玩别人做好的。 ⭐ 7.3k
 - **[Idyll](https://idyll-lang.org/)** 🛠️ — 用类似 Markdown 的语法写可交互文章，变量、滑块和图表直接写在正文里。 ⭐ 2k · [源码](https://github.com/idyll-lang/idyll)
 - **[Observable](https://observablehq.com/)** 🛠️ 🪙 — 在线 JavaScript 笔记本，改一个单元格整页联动，很多数据可视化讲解都在这上面写。
 - **[Mafs](https://mafs.dev/)** 🛠️ — React 组件库，几行代码做出能拖动点和函数的数学图。 ⭐ 3.5k · [源码](https://github.com/stevenpetryk/mafs)
 - **[p5.js](https://p5js.org/zh-Hans/)** 🛠️ 🀄 — 面向艺术和教育的 JavaScript 绘图库，在线编辑器打开就能写，做小仿真最容易上手。 ⭐ 24.5k · [源码](https://github.com/processing/p5.js)
 - **[Tangle](http://worrydream.com/Tangle/)** 🛠️ — Bret Victor 做的“可拖动数字”小库，“探索式讲解”这个说法就来自他 2011 年的文章。 ⭐ 1.8k · [源码](https://github.com/worrydream/Tangle)
-- **[Manim](https://github.com/3b1b/manim)** 🛠️ — 3Blue1Brown 做数学动画用的 Python 引擎，适合把讲解做成视频。 ⭐ 97.5k
-- **[Motion Canvas](https://motion-canvas.io/)** 🛠️ — 用 TypeScript 代码做讲解动画，时间轴和代码同步，适合技术类视频。 ⭐ 20.8k · [源码](https://github.com/motion-canvas/motion-canvas)
+- **[Manim](https://github.com/3b1b/manim)** 🛠️ — 3Blue1Brown 做数学动画用的 Python 引擎，适合把讲解做成视频。 ⭐ 97.7k
+- **[Motion Canvas](https://motion-canvas.io/)** 🛠️ — 用 TypeScript 代码做讲解动画，时间轴和代码同步，适合技术类视频。 ⭐ 21k · [源码](https://github.com/motion-canvas/motion-canvas)
 
 <a id="cat-own"></a>
 ## 中文互动实验（本清单作者的项目）
