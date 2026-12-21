@@ -12,7 +12,7 @@ Dragging a slider once teaches more than watching a video ten times. These resou
 
 Good ones are scattered across university sites, personal blogs and game stores. This list picks the hands-on ones, sorts them by subject, says what each one teaches, and flags Chinese versions, paid products and downloads.
 
-110 resources · star counts refreshed 2026-12-14
+110 resources · star counts refreshed 2026-12-21
 
 ## Contents
 
@@ -72,13 +72,13 @@ Only resources you can **actually interact with** are listed: things to drag, ch
 - **[Bartosz Ciechanowski](https://ciechanow.ski/)** 📖 — Long-form explainers on mechanical watches, GPS, camera lenses, engines, airfoils and more, each with dozens of draggable 3D figures.
 - **[Falstad Circuit Simulator](https://www.falstad.com/circuit/)** 🔬 — Build circuits in the browser and watch current flow as moving dots; dozens of examples from RC circuits to op-amps. ⭐ 3k · [source](https://github.com/sharpie7/circuitjs1)
 - **[Ray Optics Simulation](https://phydemo.app/ray-optics/)** 🔬 🀄 — A geometric optics simulator; place lenses, mirrors and light sources and trace the rays. ⭐ 1.8k · [source](https://github.com/ricktu288/ray-optics)
-- **[myPhysicsLab](https://www.myphysicslab.com/)** 🔬 — Classical mechanics simulations (pendulums, springs, collisions) with adjustable parameters and energy graphs. ⭐ 457 · [source](https://github.com/myphysicslab/myphysicslab)
+- **[myPhysicsLab](https://www.myphysicslab.com/)** 🔬 — Classical mechanics simulations (pendulums, springs, collisions) with adjustable parameters and energy graphs. ⭐ 458 · [source](https://github.com/myphysicslab/myphysicslab)
 - **[oPhysics](https://ophysics.com/)** 🔬 — Hundreds of small simulations on kinematics, forces, waves, optics and electromagnetism, organized like a physics course.
 - **[Algodoo](https://www.algodoo.com/)** 🔬 💻 — A 2D physics sandbox where anything you draw starts moving; good for playful mechanics.
-- **[Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution)** 🔬 💻 — Educational digital logic software used in many university courses, from gates up to a simple CPU. ⭐ 8k
+- **[Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution)** 🔬 💻 — Educational digital logic software used in many university courses, from gates up to a simple CPU. ⭐ 8.1k
 - **[Digital](https://github.com/hneemann/Digital)** 🔬 💻 — Another digital circuit designer and simulator with stepping, timing diagrams and FPGA export. ⭐ 6.2k
 - **[Scale of the Universe 2](https://htwins.net/scale2/)** 📖 — Zoom from the Planck length to the observable universe to get a feel for scale.
-- **[Stellarium Web](https://stellarium-web.org/)** 🔬 — A planetarium in the browser; see the sky from any place and time and click any object for details. ⭐ 676 · [source](https://github.com/Stellarium/stellarium-web-engine)
+- **[Stellarium Web](https://stellarium-web.org/)** 🔬 — A planetarium in the browser; see the sky from any place and time and click any object for details. ⭐ 677 · [source](https://github.com/Stellarium/stellarium-web-engine)
 - **[NASA's Eyes](https://eyes.nasa.gov/)** 🔬 — NASA's 3D solar system with real-time positions of planets, asteroids and spacecraft, plus mission replays.
 - **[Kerbal Space Program](https://www.kerbalspaceprogram.com/)** 🎮 💰 💻 — Build rockets and fly real orbital mechanics; many people first understand orbits here.
 
@@ -115,7 +115,7 @@ Only resources you can **actually interact with** are listed: things to drag, ch
 - **[Zachtronics games](https://www.zachtronics.com/)** 🎮 💰 💻 — Hard programming puzzle games such as TIS-100, SHENZHEN I/O and EXAPUNKS.
 - **[Terminus](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)** 🎮 — A text adventure from MIT where ls, cd and mv are how you explore; the gentlest command-line intro. ⭐ 177 · [source](https://github.com/mprat/Terminus)
 - **[OverTheWire Bandit](https://overthewire.org/wargames/bandit/)** 🎮 — SSH into a server and find each level's password; Linux command line and security basics.
-- **[Command Challenge](https://cmdchallenge.com/)** 🎮 — Solve each task with a single Bash command, checked in a real container. ⭐ 735 · [source](https://github.com/jarv/cmdchallenge)
+- **[Command Challenge](https://cmdchallenge.com/)** 🎮 — Solve each task with a single Bash command, checked in a real container. ⭐ 736 · [source](https://github.com/jarv/cmdchallenge)
 - **[The Deadlock Empire](https://deadlockempire.github.io/)** 🎮 — Play the scheduler and interleave threads until the program breaks; learn deadlocks and race conditions. ⭐ 1.1k · [source](https://github.com/deadlockempire/deadlockempire.github.io)
 - **[Regex Crossword](https://regexcrossword.com/)** 🎮 — Crossword puzzles where every row and column is a regular expression.
 - **[RegexOne](https://regexone.com/)** 📖 — A step-by-step regex tutorial with an exercise on every page.
@@ -127,15 +127,15 @@ Only resources you can **actually interact with** are listed: things to drag, ch
 ## Algorithms, networks and systems
 
 - **[VisuAlgo](https://visualgo.net/en)** 📖 🀄 — From the National University of Singapore; step through sorting, trees, graphs and more on your own data.
-- **[Hello Algo](https://www.hello-algo.com/)** 📖 🀄 — An open-source book that animates data structures and algorithms, with runnable code in a dozen languages. ⭐ 133.3k · [source](https://github.com/krahets/hello-algo)
-- **[Algorithm Visualizer](https://algorithm-visualizer.org/)** 📖 — Watch arrays, trees and graphs change as the code runs line by line, and edit the code yourself. ⭐ 49.7k · [source](https://github.com/algorithm-visualizer/algorithm-visualizer)
+- **[Hello Algo](https://www.hello-algo.com/)** 📖 🀄 — An open-source book that animates data structures and algorithms, with runnable code in a dozen languages. ⭐ 133.5k · [source](https://github.com/krahets/hello-algo)
+- **[Algorithm Visualizer](https://algorithm-visualizer.org/)** 📖 — Watch arrays, trees and graphs change as the code runs line by line, and edit the code yourself. ⭐ 49.8k · [source](https://github.com/algorithm-visualizer/algorithm-visualizer)
 - **[Data Structure Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)** 📖 — Classic step-by-step animations of heaps, AVL and red-black trees, hash tables and B-trees.
 - **[PathFinding.js](https://qiao.github.io/PathFinding.js/visual/)** 🔬 — Draw walls on a grid and watch A*, Dijkstra and breadth-first search find a path. ⭐ 8.7k · [source](https://github.com/qiao/PathFinding.js)
 - **[Red Blob Games](https://www.redblobgames.com/)** 📖 — Game-development algorithms such as A*, hexagonal grids and noise-based maps, with draggable diagrams.
 - **[Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)** 📖 — Mike Bostock's classic essay animating sampling, shuffling, sorting and maze generation.
 - **[Sorting Algorithms Animations](https://www.toptal.com/developers/sorting-algorithms)** 📖 — Eight sorting algorithms racing side by side on random, nearly sorted and reversed input.
 - **[The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/)** 📖 — An animated walkthrough of the Raft consensus algorithm: leader election, log replication and partitions. ⭐ 3.6k · [source](https://github.com/benbjohnson/thesecretlivesofdata)
-- **[The Illustrated TLS 1.3 Connection](https://tls13.xargs.org/)** 📖 — Every byte of a TLS 1.3 handshake, explained and annotated. ⭐ 922 · [source](https://github.com/syncsynchalt/illustrated-tls13)
+- **[The Illustrated TLS 1.3 Connection](https://tls13.xargs.org/)** 📖 — Every byte of a TLS 1.3 handshake, explained and annotated. ⭐ 923 · [source](https://github.com/syncsynchalt/illustrated-tls13)
 - **[Float Exposed](https://float.exposed/)** 🛠️ — Flip the bits of a floating-point number and see the value change.
 - **[Visual 6502](http://www.visual6502.org/JSSim/)** 🔬 — A transistor-level simulation of the 6502 CPU, lighting up each transistor as it runs.
 
@@ -148,7 +148,7 @@ Only resources you can **actually interact with** are listed: things to drag, ch
 - **[LLM Visualization](https://bbycroft.net/llm)** 📖 — A 3D walkthrough of every matrix operation inside a small GPT. ⭐ 5.6k · [source](https://github.com/bbycroft/llm-viz)
 - **[Tiktokenizer](https://tiktokenizer.vercel.app/)** 🛠️ — Paste text and see how different models' tokenizers split it into tokens. ⭐ 1.7k · [source](https://github.com/dqbd/tiktokenizer)
 - **[GAN Lab](https://poloclub.github.io/ganlab/)** 🔬 — Train a GAN in the browser and watch the generator and discriminator compete. ⭐ 1.5k · [source](https://github.com/poloclub/ganlab)
-- **[Diffusion Explainer](https://poloclub.github.io/diffusion-explainer/)** 📖 — See how Stable Diffusion denoises step by step into an image that matches the prompt. ⭐ 518 · [source](https://github.com/poloclub/diffusion-explainer)
+- **[Diffusion Explainer](https://poloclub.github.io/diffusion-explainer/)** 📖 — See how Stable Diffusion denoises step by step into an image that matches the prompt. ⭐ 519 · [source](https://github.com/poloclub/diffusion-explainer)
 - **[MLU-Explain](https://mlu-explain.github.io/)** 📖 📦 — Amazon's Machine Learning University explainers on bias and variance, ROC curves, cross-validation, trees and more. ⭐ 945 · [source](https://github.com/aws-samples/aws-mlu-explain)
 - **[PAIR AI Explorables](https://pair.withgoogle.com/explorables/)** 📖 — Google PAIR's short explainers on fairness, differential privacy and model memorization. ⭐ 71 · [source](https://github.com/PAIR-code/ai-explorables)
 - **[Understanding UMAP](https://pair-code.github.io/understanding-umap/)** 📖 — Compares UMAP and t-SNE and shows how their parameters reshape the same data. ⭐ 201 · [source](https://github.com/PAIR-code/understanding-umap)
@@ -189,14 +189,14 @@ Only resources you can **actually interact with** are listed: things to drag, ch
 <a id="cat-make"></a>
 ## Make your own
 
-- **[Game-Anything](https://github.com/HKUDS/Game-Anything)** 🛠️ 🆕 — An open-source kit from HKU's Data Intelligence Lab for AI coding assistants; say what you want to learn and it builds a browser game whose rules encode the key ideas. Play others' games on GameHub. ⭐ 7.3k
+- **[Game-Anything](https://github.com/HKUDS/Game-Anything)** 🛠️ 🆕 — An open-source kit from HKU's Data Intelligence Lab for AI coding assistants; say what you want to learn and it builds a browser game whose rules encode the key ideas. Play others' games on GameHub. ⭐ 8.8k
 - **[Idyll](https://idyll-lang.org/)** 🛠️ — Write interactive articles in a Markdown-like language with variables, sliders and charts inline. ⭐ 2k · [source](https://github.com/idyll-lang/idyll)
 - **[Observable](https://observablehq.com/)** 🛠️ 🪙 — Reactive JavaScript notebooks in the browser, home to many data-visualization explainers.
 - **[Mafs](https://mafs.dev/)** 🛠️ — React components for interactive math: draggable points, functions and vectors. ⭐ 3.5k · [source](https://github.com/stevenpetryk/mafs)
-- **[p5.js](https://p5js.org/)** 🛠️ 🀄 — A JavaScript library for creative coding with an online editor; the easiest start for small simulations. ⭐ 24.5k · [source](https://github.com/processing/p5.js)
+- **[p5.js](https://p5js.org/)** 🛠️ 🀄 — A JavaScript library for creative coding with an online editor; the easiest start for small simulations. ⭐ 24.6k · [source](https://github.com/processing/p5.js)
 - **[Tangle](http://worrydream.com/Tangle/)** 🛠️ — Bret Victor's library for reactive, draggable numbers in text, from the author of the Explorable Explanations essay. ⭐ 1.8k · [source](https://github.com/worrydream/Tangle)
-- **[Manim](https://github.com/3b1b/manim)** 🛠️ — The Python engine 3Blue1Brown uses for math animations; for explainers as videos. ⭐ 97.7k
-- **[Motion Canvas](https://motion-canvas.io/)** 🛠️ — Create explanatory animations in TypeScript with a synced timeline, popular for technical videos. ⭐ 21k · [source](https://github.com/motion-canvas/motion-canvas)
+- **[Manim](https://github.com/3b1b/manim)** 🛠️ — The Python engine 3Blue1Brown uses for math animations; for explainers as videos. ⭐ 98k
+- **[Motion Canvas](https://motion-canvas.io/)** 🛠️ — Create explanatory animations in TypeScript with a synced timeline, popular for technical videos. ⭐ 21.5k · [source](https://github.com/motion-canvas/motion-canvas)
 
 <a id="cat-own"></a>
 ## Chinese explorables (by the author of this list)
@@ -212,7 +212,7 @@ These Chinese explorables are by the author of this list. Suggestions of other C
 ## Related lists
 
 - [awesome-explorables](https://github.com/blob42/awesome-explorables) — An English list of explorable explanations. · ⭐ 1.1k
-- [awesome-learn-by-playing](https://github.com/lmammino/awesome-learn-by-playing) — Tech resources for learning by playing games. · ⭐ 895
+- [awesome-learn-by-playing](https://github.com/lmammino/awesome-learn-by-playing) — Tech resources for learning by playing games. · ⭐ 897
 - [Explorable Explanations (Bret Victor, 2011)](http://worrydream.com/ExplorableExplanations/) — The essay that named the idea.
 
 <a id="contributing"></a>
