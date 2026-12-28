@@ -2,15 +2,15 @@
  "3b1b/manim": {
   "archived": false,
   "created": "2015-03-22",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-09-09",
-  "stars": 97982
+  "stars": 98241
  },
  "DU8866-nice/agent-explorables": {
   "archived": false,
   "created": "2026-12-08",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-08",
   "stars": 0
@@ -18,7 +18,7 @@
  "DU8866-nice/dive-into-signals": {
   "archived": false,
   "created": "2026-12-05",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-05",
   "stars": 0
@@ -26,7 +26,7 @@
  "DU8866-nice/llm-explorables": {
   "archived": false,
   "created": "2026-12-06",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-06",
   "stars": 0
@@ -34,7 +34,7 @@
  "DU8866-nice/sound-explorables": {
   "archived": false,
   "created": "2026-12-09",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-09",
   "stars": 0
@@ -42,15 +42,15 @@
  "HKUDS/Game-Anything": {
   "archived": false,
   "created": "2026-12-06",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-20",
-  "stars": 8781
+  "pushed": "2026-12-28",
+  "stars": 9828
  },
  "Jezzamonn/fourier": {
   "archived": false,
   "created": "2018-07-28",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-07-26",
   "stars": 2725
@@ -58,15 +58,15 @@
  "NUKnightLab/sql-mysteries": {
   "archived": false,
   "created": "2018-01-17",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2025-04-14",
-  "stars": 2270
+  "stars": 2271
  },
  "PAIR-code/ai-explorables": {
   "archived": false,
   "created": "2020-05-07",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-06-11",
   "stars": 71
@@ -74,7 +74,7 @@
  "PAIR-code/understanding-umap": {
   "archived": false,
   "created": "2019-11-04",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-06-24",
   "stars": 201
@@ -82,23 +82,23 @@
  "Stellarium/stellarium-web-engine": {
   "archived": false,
   "created": "2018-06-15",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2026-12-15",
-  "stars": 677
+  "stars": 676
  },
  "algorithm-visualizer/algorithm-visualizer": {
   "archived": false,
   "created": "2016-05-15",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2024-06-09",
-  "stars": 49833
+  "stars": 49864
  },
  "aws-samples/aws-mlu-explain": {
   "archived": true,
   "created": "2021-10-13",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2024-11-12",
   "stars": 945
@@ -106,103 +106,103 @@
  "bbycroft/llm-viz": {
   "archived": false,
   "created": "2023-03-01",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-08-10",
-  "stars": 5630
+  "stars": 5636
  },
  "benbjohnson/thesecretlivesofdata": {
   "archived": false,
   "created": "2013-08-02",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2023-03-08",
-  "stars": 3620
+  "stars": 3622
  },
  "blob42/awesome-explorables": {
   "archived": false,
   "created": "2017-03-01",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
   "pushed": "2026-08-14",
-  "stars": 1079
+  "stars": 1082
  },
  "cambecc/earth": {
   "archived": false,
   "created": "2013-11-04",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2022-10-01",
-  "stars": 6639
+  "stars": 6642
  },
  "codecombat/codecombat": {
   "archived": false,
   "created": "2013-12-14",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "stars": 8592
+  "stars": 8591
  },
  "deadlockempire/deadlockempire.github.io": {
   "archived": false,
   "created": "2016-01-31",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-2.0",
   "pushed": "2025-05-09",
-  "stars": 1065
+  "stars": 1067
  },
  "dqbd/tiktokenizer": {
   "archived": false,
   "created": "2023-03-02",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2025-04-24",
-  "stars": 1744
+  "stars": 1746
  },
  "eternagame/EternaJS": {
   "archived": false,
   "created": "2018-04-30",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-23",
   "stars": 12
  },
  "flukeout/css-diner": {
   "archived": false,
   "created": "2014-02-08",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MPL-2.0",
   "pushed": "2023-09-19",
-  "stars": 2870
+  "stars": 2871
  },
  "geogebra/geogebra": {
   "archived": false,
   "created": "2011-10-09",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
-  "pushed": "2026-12-18",
-  "stars": 2425
+  "pushed": "2026-12-25",
+  "stars": 2431
  },
  "gfxfundamentals/webgl-fundamentals": {
   "archived": false,
   "created": "2012-01-24",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2025-02-26",
-  "stars": 5037
+  "stars": 5038
  },
  "git-learning-game/oh-my-git": {
   "archived": false,
   "created": "2020-03-31",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2025-12-02",
-  "stars": 2917
+  "stars": 2916
  },
  "googlecreativelab/chrome-music-lab": {
   "archived": true,
   "created": "2016-02-29",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2024-02-28",
   "stars": 2412
@@ -210,23 +210,23 @@
  "hneemann/Digital": {
   "archived": false,
   "created": "2016-06-28",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
   "pushed": "2026-11-20",
-  "stars": 6247
+  "stars": 6256
  },
  "idyll-lang/idyll": {
   "archived": false,
   "created": "2017-02-03",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2023-02-04",
-  "stars": 2044
+  "stars": 2045
  },
  "jarv/cmdchallenge": {
   "archived": false,
   "created": "2017-01-16",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-11-03",
   "stars": 736
@@ -234,39 +234,39 @@
  "joshwcomeau/waveforms": {
   "archived": false,
   "created": "2017-11-19",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2018-02-21",
-  "stars": 1484
+  "stars": 1485
  },
  "krahets/hello-algo": {
   "archived": false,
   "created": "2022-11-04",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
-  "pushed": "2026-12-17",
-  "stars": 133463
+  "pushed": "2026-12-26",
+  "stars": 133645
  },
  "lmammino/awesome-learn-by-playing": {
   "archived": false,
   "created": "2021-05-31",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2025-08-11",
-  "stars": 897
+  "stars": 898
  },
  "logisim-evolution/logisim-evolution": {
   "archived": false,
   "created": "2014-09-19",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
-  "pushed": "2026-12-18",
-  "stars": 8055
+  "pushed": "2026-12-28",
+  "stars": 8085
  },
  "magwo/elevatorsaga": {
   "archived": false,
   "created": "2014-08-15",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2022-11-21",
   "stars": 2561
@@ -274,31 +274,31 @@
  "motion-canvas/motion-canvas": {
   "archived": false,
   "created": "2022-08-03",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-07-02",
-  "stars": 21452
+  "stars": 21758
  },
  "mprat/Terminus": {
   "archived": false,
   "created": "2012-05-22",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-2.0",
   "pushed": "2022-01-09",
-  "stars": 177
+  "stars": 176
  },
  "myphysicslab/myphysicslab": {
   "archived": false,
   "created": "2016-10-19",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2024-11-25",
-  "stars": 458
+  "stars": 459
  },
  "ncase/ballot": {
   "archived": false,
   "created": "2016-12-11",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
   "pushed": "2024-10-23",
   "stars": 224
@@ -306,7 +306,7 @@
  "ncase/covid-19": {
   "archived": false,
   "created": "2020-04-28",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
   "pushed": "2024-05-25",
   "stars": 235
@@ -314,7 +314,7 @@
  "ncase/crowds": {
   "archived": false,
   "created": "2018-03-26",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
   "pushed": "2021-09-30",
   "stars": 450
@@ -322,71 +322,71 @@
  "ncase/polygons": {
   "archived": false,
   "created": "2014-09-14",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
   "pushed": "2022-11-07",
-  "stars": 1360
+  "stars": 1361
  },
  "ncase/trust": {
   "archived": false,
   "created": "2017-07-24",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
   "pushed": "2025-12-29",
-  "stars": 6374
+  "stars": 6381
  },
  "ncase/wbwwb": {
   "archived": false,
   "created": "2016-10-20",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2025-04-08",
-  "stars": 1494
+  "stars": 1493
  },
  "olistic/warriorjs": {
   "archived": false,
   "created": "2015-04-29",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-12",
-  "stars": 9538
+  "stars": 9541
  },
  "patriciogonzalezvivo/thebookofshaders": {
   "archived": false,
   "created": "2015-03-15",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2026-02-28",
-  "stars": 7111
+  "stars": 7120
  },
  "pcottle/learnGitBranching": {
   "archived": false,
   "created": "2012-08-13",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-20",
-  "stars": 34343
+  "pushed": "2026-12-27",
+  "stars": 34363
  },
  "poloclub/cnn-explainer": {
   "archived": false,
   "created": "2019-11-03",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2023-10-14",
-  "stars": 9157
+  "stars": 9161
  },
  "poloclub/diffusion-explainer": {
   "archived": false,
   "created": "2022-12-27",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2024-08-31",
-  "stars": 519
+  "stars": 521
  },
  "poloclub/ganlab": {
   "archived": false,
   "created": "2018-03-28",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-03-22",
   "stars": 1548
@@ -394,79 +394,79 @@
  "poloclub/transformer-explainer": {
   "archived": false,
   "created": "2024-05-16",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-06-06",
-  "stars": 9313
+  "stars": 9336
  },
  "processing/p5.js": {
   "archived": false,
   "created": "2013-02-26",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "LGPL-2.1",
-  "pushed": "2026-12-19",
-  "stars": 24569
+  "pushed": "2026-12-28",
+  "stars": 24637
  },
  "qiao/PathFinding.js": {
   "archived": false,
   "created": "2011-10-06",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2024-06-20",
-  "stars": 8734
+  "stars": 8735
  },
  "ricktu288/ray-optics": {
   "archived": false,
   "created": "2016-02-22",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
-  "stars": 1835
+  "stars": 1837
  },
  "screeps/screeps": {
   "archived": false,
   "created": "2016-11-09",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "ISC",
   "pushed": "2026-12-09",
-  "stars": 3366
+  "stars": 3368
  },
  "seeingtheory/Seeing-Theory": {
   "archived": false,
   "created": "2017-03-12",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2023-09-25",
-  "stars": 2214
+  "stars": 2219
  },
  "sharpie7/circuitjs1": {
   "archived": false,
   "created": "2015-06-15",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-2.0",
   "pushed": "2024-01-22",
-  "stars": 3023
+  "stars": 3033
  },
  "stevenpetryk/mafs": {
   "archived": false,
   "created": "2020-08-18",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-11-05",
-  "stars": 3463
+  "stars": 3466
  },
  "syncsynchalt/illustrated-tls13": {
   "archived": false,
   "created": "2018-10-30",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-01-07",
-  "stars": 923
+  "stars": 922
  },
  "tensorflow/playground": {
   "archived": false,
   "created": "2016-04-04",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-06-10",
   "stars": 13149
@@ -474,23 +474,23 @@
  "thomaspark/flexboxfroggy": {
   "archived": false,
   "created": "2015-11-24",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-21",
-  "stars": 7387
+  "stars": 7386
  },
  "thomaspark/gridgarden": {
   "archived": false,
   "created": "2017-03-29",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-21",
-  "stars": 3397
+  "stars": 3395
  },
  "worrydream/Tangle": {
   "archived": false,
   "created": "2011-06-11",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2011-11-24",
   "stars": 1804
