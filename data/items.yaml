@@ -287,6 +287,14 @@ categories:
         zh: true
         zh_desc: "写 Python 或 JavaScript 指挥英雄打怪升级，面向中小学生，有中文界面。"
         en_desc: "Write Python or JavaScript to guide a hero through dungeons; aimed at school students."
+      - name: "蟒行记"
+        name_en: "Mangxingji"
+        url: https://lyrapower.github.io/Lyrapower/mangxingji/
+        repo: Lyrapower/mangxingji
+        kind: game
+        zh: true
+        zh_desc: "一屏一张 Python 代码卡，猜输出、找错、填空，答错的卡会按遗忘曲线再出现；也能操控小蟒蛇闯关答题。"
+        en_desc: "Python cards on your phone: predict the output, spot the bug or fill the blank, and missed cards come back on a spaced schedule. Interface in Chinese."
       - name: "CodinGame"
         url: https://www.codingame.com/
         kind: game
